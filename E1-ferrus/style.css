@@ -8,6 +8,12 @@ height: 100vh;
 margin: 0;
 }
 
+.card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 10px 25px rgb(215, 50, 53);
+}
+
 .card{
 background-color: rgb(243, 243, 248);
 border-radius: 12px;
